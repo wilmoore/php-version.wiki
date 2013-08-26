@@ -1,5 +1,3 @@
-Additional Installation Methods
-
 The recommended installation method will always be featured on the readme.md; however, this page is for documenting additional installation methods:
 
 **cURL** (for those that prefer not to install via `homebrew` or `git`):
