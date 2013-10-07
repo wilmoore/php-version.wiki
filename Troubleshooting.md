@@ -15,4 +15,4 @@ If you are having a problem, sometimes, running the *master* branch directly may
 % source php-version/bug-report.sh
 ```
 
-*NOTE*: pasting the output of the above command into a bug report is a tremendous way to assist us in helping you.
+**NOTE**: pasting the output of the above command into a bug report is a tremendous way to assist us in helping you.
