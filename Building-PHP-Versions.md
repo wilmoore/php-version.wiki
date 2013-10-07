@@ -16,14 +16,15 @@ SEE: https://github.com/CHH/php-build for further details
 
 ```bash
 % PHP_TARGET_VERSION=5.5.3
+% PHP_INSTALL_PREFIX=$HOME/.phps
 % mkdir -p /tmp/src/php-$PHP_TARGET_VERSION
 % cd /tmp/src/php-$PHP_TARGET_VERSION
 % curl -# -L http://downloads.php.net/stas/php-$PHP_TARGET_VERSION.tar.gz | tar -xz --strip 1
 % ./configure \
             --sysconfdir=/private/etc \
-            --prefix=/usr/local/Cellar/php/5.4.0a3 \
-            --with-config-file-path=/usr/local/Cellar/php/5.4.0a3/etc \
-            --mandir=/usr/local/Cellar/php/5.4.0a3/share/man \
+            --prefix=$PHP_INSTALL_PREFIX/$PHP_TARGET_VERSION \
+            --with-config-file-path=$PHP_INSTALL_PREFIX/$PHP_TARGET_VERSION/etc \
+            --mandir=$PHP_INSTALL_PREFIX/$PHP_TARGET_VERSION/share/man \
             --disable-debug \
             --enable-bcmath \
             --enable-calendar \
@@ -32,6 +33,7 @@ SEE: https://github.com/CHH/php-build for further details
             --enable-fpm \
             --enable-ftp \
             --enable-gd-native-ttf \
+            --enable-libxml \
             --enable-mbstring \
             --enable-mbregex \
             --enable-pcntl \
@@ -47,19 +49,21 @@ SEE: https://github.com/CHH/php-build for further details
             --with-curl=/usr \
             --with-freetype-dir=/opt/local \
             --with-gd \
-            --with-gettext=/usr/local/Cellar/gettext/0.17 \
-            --with-iconv-dir=/usr \
+            --with-gettext \
+            --with-iconv \
             --with-iodbc \
-            --with-jpeg-dir=/usr/local/Cellar/jpeg/8b \
+            --with-jpeg-dir=/usr \
             --with-kerberos=/usr \
             --with-ldap \
             --with-ldap-sasl=/usr \
-            --with-libxml-dir=/usr/local/Cellar/libxml2/2.7.7 \
-            --with-mcrypt=/usr/local/Cellar/mcrypt/2.5.8 \
+            --with-libxml-dir=/usr/local \
+            --with-mcrypt=/usr/local \
             --with-mysqli=mysqlnd \
             --with-openssl=/usr \
             --with-pdo-mysql=mysqlnd \
-            --with-png-dir=/usr/local/Cellar/libpng/1.2.44 \
+            --with-pdo-sqlite \
+            --with-png-dir=/usr \
+            --with-sqlite3 \
             --with-tidy \
             --with-xmlrpc \
             --with-xsl=/usr \
