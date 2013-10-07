@@ -1,3 +1,16 @@
-### Sorry, but `php-version` was unable to find directory 'x.x.x' under ...
+If you are having a problem, sometimes, running the *master* branch directly may solve your problem. BTW, while some people run the *master* branch at all times, you don't have to; this is simply a temporary debugging step to help us figure out how to help you.
 
--   You have not installed the requested version of PHP.
+### Temporarily running from master
+
+```bash
+% cd /tmp
+% git clone https://github.com/wilmoore/php-version.git
+% source php-version/php-version.sh
+```
+
+### Gathering Debug Info
+```bash
+% cd /tmp
+% git clone https://github.com/wilmoore/php-version.git
+% ./php-version/bug-report.sh
+```
