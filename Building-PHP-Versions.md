@@ -1,4 +1,6 @@
-### Homebrew PHP
+While there are several methodologies for 
+
+### Homebrew PHP (recommended for Mac OSX users)
 
 ```bash
 % brew tap josegonzalez/homebrew-php
@@ -6,7 +8,11 @@
 % brew unlink php55
 ```
 
-### Do It Yourself
+### PHP Build (recommended for *nix Users)
+
+SEE: https://github.com/CHH/php-build for further details
+
+### Do It Yourself (recommended for those that need more control)
 
 ```bash
 % PHP_TARGET_VERSION=5.5.3
@@ -59,5 +65,4 @@
             --with-xsl=/usr \
             --with-zlib=/usr \
             --without-pear \
-
 ```
