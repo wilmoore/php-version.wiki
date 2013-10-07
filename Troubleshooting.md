@@ -12,5 +12,5 @@ If you are having a problem, sometimes, running the *master* branch directly may
 ```bash
 % cd /tmp
 % git clone https://github.com/wilmoore/php-version.git
-% ./php-version/bug-report.sh
+% source php-version/bug-report.sh
 ```
