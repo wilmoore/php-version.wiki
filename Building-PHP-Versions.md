@@ -1,5 +1,3 @@
-While there are several methodologies for 
-
 ### Homebrew PHP (recommended for Mac OSX users)
 
 ```bash
