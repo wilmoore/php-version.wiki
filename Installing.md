@@ -13,7 +13,6 @@ The recommended installation method will always be featured on the readme.md; ho
     % git clone https://github.com/wilmoore/php-version.git
 
     # add the following to your shell's configuration file (i.e. `.bashrc`):
-    export PHP_VERSIONS=$HOME/.local/php/versions
     source $HOME/.local/php-version/php-version.sh && php-version 5.x.x
 
 **php-version contributors**:
