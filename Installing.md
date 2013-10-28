@@ -6,19 +6,30 @@ The recommended installation method will always be featured on the readme.md; ho
     % cd !$
     % curl -# -L https://github.com/wilmoore/php-version/tarball/master | tar -xz --strip 1
 
-**Git/Github** (for `php-version` contributors and/or non-`homebrew` users):
+**Git/Github** (for non-`homebrew` users):
 
-    # clone your fork of `php-version`
-    % cd $HOME/local
-    % git clone https://github.com/YOUR-USERNAME/php-version.git
-    % git remote add upstream https://github.com/wilmoore/php-version.git
+    % mkdir $HOME/.local
+    % cd $HOME/.local
+    % git clone https://github.com/wilmoore/php-version.git
 
     # add the following to your shell's configuration file (i.e. `.bashrc`):
-    export PHP_VERSIONS=$HOME/local/php/versions
-    source $HOME/local/php-version/php-version.sh && php-version 5.x.x
+    export PHP_VERSIONS=$HOME/.local/php/versions
+    source $HOME/.local/php-version/php-version.sh && php-version 5.x.x
 
-    # get the latest changes
-    % cd php-version
+**php-version contributors**:
+
+    # IMPORTANT: first, fork `php-version` to your GITHUB_USER
+    % cd $PROJECTS_ROOT # or wherever you store your projects
+    % git clone https://github.com/GITHUB_USER/php-version.git
+    % git remote add upstream https://github.com/wilmoore/php-version.git
+
+    # add the following to your shell's configuration file (i.e. `.bashrc` or `.zshrc`):
+    source $PROJECTS_ROOT/php-version/php-version.sh && php-version 5.x.x
+
+    # adding a feature
+    % cd $PROJECTS_ROOT/php-version
     % git checkout master
     % git pull upstream master
-    % git push
+    % git push origin master
+    % git checkout -b new-feature
+    # edit, commit, push, pull-request
