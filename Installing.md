@@ -2,18 +2,22 @@ The recommended installation method will always be featured on the readme.md; ho
 
 **cURL** (for non-OSX users or those that prefer not to use `homebrew`):
 
-    % mkdir -p $HOME/local/php-version # or your place of choice
+    % mkdir $HOME/.local
+    % mkdir -p $HOME/.local/php-version # or your place of choice
     % cd !$
     % curl -# -L https://github.com/wilmoore/php-version/tarball/master | tar -xz --strip 1
 
-**Git/Github** (for non-`homebrew` users):
+    # add the following to your shell's configuration file (i.e. `.bashrc` or `.zshrc`):
+    source $PROJECTS_ROOT/php-version/php-version.sh && php-version 5.x.x
+
+**Git/Github** (for non-OSX users or those that prefer not to use `homebrew`):
 
     % mkdir $HOME/.local
     % cd $HOME/.local
     % git clone https://github.com/wilmoore/php-version.git
 
-    # add the following to your shell's configuration file (i.e. `.bashrc`):
-    source $HOME/.local/php-version/php-version.sh && php-version 5.x.x
+    # add the following to your shell's configuration file (i.e. `.bashrc` or `.zshrc`):
+    source $PROJECTS_ROOT/php-version/php-version.sh && php-version 5.x.x
 
 **php-version contributors**:
 
