@@ -1,5 +1,9 @@
 The recommended installation method will always be featured on the readme.md; however, this page is for documenting additional installation methods:
 
+**cURL + here string**:
+
+    % source /dev/stdin <<< "$(curl -fsSL https://raw.github.com/wilmoore/php-version/master/php-version.sh)"
+
 **cURL** (for non-OSX users or those that prefer not to use `homebrew`):
 
     % mkdir $HOME/.local
