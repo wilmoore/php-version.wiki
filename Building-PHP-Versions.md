@@ -2,8 +2,9 @@
 
 ```bash
 % brew tap josegonzalez/homebrew-php
-% brew install php55
-% brew unlink php55
+% install php56 --without-pear --without-apache --with-pgsql --with-fpm --with-intl --with-gmp --with-homebrew-curl --with-homebrew-openssl --with-homebrew-libxslt --with-imap --with-pgsql || true
+% install php56-intl || true
+% unlink  php56 || true
 ```
 
 ### PHP Build (recommended for *nix Users)
