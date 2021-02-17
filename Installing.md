@@ -23,6 +23,16 @@ The recommended installation method will always be featured on the readme.md; ho
     # add the following to your shell's configuration file (i.e. `.bashrc` or `.zshrc`):
     source $HOME/.local/php-version/php-version.sh && php-version 5.x.x
 
+**Arch Linux**:
+
+an [AUR package of the same name](https://aur.archlinux.org/packages/php-version) has been created for easy install management
+ - first install the `php-version` package
+ - then source and initialize the script file by adding the following to your shell's config file (i.e. `.bashrc` or `.zshrc`):
+```bash
+source /usr/bin/php-version/php-version.sh && php-version 5.x.x
+```
+(`bug-report.sh`, the current `changelog.md`, and the main `README.md` can also be found in `/usr/bin/php-version`)
+
 **php-version contributors**:
 
     # IMPORTANT: first, fork `php-version` to your GITHUB_USER
