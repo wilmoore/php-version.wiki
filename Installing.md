@@ -29,9 +29,9 @@ an [AUR package of the same name](https://aur.archlinux.org/packages/php-version
  - first install the `php-version` package
  - then source and initialize the script file by adding the following to your shell's config file (i.e. `.bashrc` or `.zshrc`):
 ```bash
-source /usr/bin/php-version/php-version.sh && php-version 5.x.x
+source /usr/lib/php-version/php-version.sh && php-version 5.x.x
 ```
-(`bug-report.sh`, the current `changelog.md`, and the main `README.md` can also be found in `/usr/bin/php-version`)
+(`bug-report.sh`, the current `changelog.md`, and the main `README.md` can also be found in `/usr/lib/php-version`)
 
 **php-version contributors**:
 
